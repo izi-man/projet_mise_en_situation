@@ -1,0 +1,13 @@
+2025-08-05 14:09:46,067 - __main__ - INFO - Démarrage de l'application
+2025-08-05 14:09:46,067 - __main__ - INFO - Dossier vérifié/créé : config
+2025-08-05 14:09:46,067 - __main__ - INFO - Dossier vérifié/créé : data\input
+2025-08-05 14:09:46,067 - __main__ - INFO - Dossier vérifié/créé : data\output
+2025-08-05 14:10:25,970 - PyPDF2.generic._data_structures - WARNING - Multiple definitions in dictionary at byte 0x8ddac for key /Info
+2025-08-05 14:10:25,970 - PyPDF2.generic._data_structures - WARNING - Multiple definitions in dictionary at byte 0x8ddb8 for key /Info
+2025-08-05 14:10:25,970 - PyPDF2.generic._data_structures - WARNING - Multiple definitions in dictionary at byte 0x8ddc4 for key /Info
+2025-08-05 14:12:10,637 - __main__ - INFO - Application terminée proprement
+2025-08-05 14:15:00,099 - __main__ - INFO - Démarrage de l'application
+2025-08-05 14:15:00,099 - __main__ - INFO - Dossier vérifié/créé : config
+2025-08-05 14:15:00,099 - __main__ - INFO - Dossier vérifié/créé : data\input
+2025-08-05 14:15:00,099 - __main__ - INFO - Dossier vérifié/créé : data\output
+2025-08-05 14:15:02,408 - __main__ - INFO - Application terminée proprement

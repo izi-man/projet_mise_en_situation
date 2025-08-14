@@ -1,0 +1,9 @@
+email:
+  serveur_smtp: "smtp.example.com"
+  port_smtp: 587
+  utilisateur: "votre@email.com"
+  mot_de_passe: "votre_mdp"
+  expediteur: "noreply@entreprise.com"
+  destinataires: 
+    - "securite@entreprise.com"
+    - "rh@entreprise.com"

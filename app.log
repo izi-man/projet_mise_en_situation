@@ -1,0 +1,3 @@
+2025-08-05 13:45:46,327 - PyPDF2.generic._data_structures - WARNING - Multiple definitions in dictionary at byte 0x8ddac for key /Info
+2025-08-05 13:45:46,327 - PyPDF2.generic._data_structures - WARNING - Multiple definitions in dictionary at byte 0x8ddb8 for key /Info
+2025-08-05 13:45:46,327 - PyPDF2.generic._data_structures - WARNING - Multiple definitions in dictionary at byte 0x8ddc4 for key /Info

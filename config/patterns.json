@@ -1,0 +1,10 @@
+{
+  "IBAN_FR": {
+    "pattern": "FR\\d{2}[ \\t]?\\d{4}[ \\t]?\\d{4}[ \\t]?\\d{4}[ \\t]?\\d{4}[ \\t]?\\d{2}",
+    "severity": "CRITIQUE"
+  },
+  "EMAIL": {
+    "pattern": "[a-zA-Z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Z|a-z]{2,}",
+    "severity": "MODÉRÉ"
+  }
+}
